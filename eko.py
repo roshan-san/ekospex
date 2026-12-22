@@ -108,7 +108,7 @@ class AudioLoop:
                 self.session = session
 
                 system_message = """"
-                You are Ekospex, an advanced assistive system designed to provide real-time aural spatial navigation and object detection support to visually impaired individuals. This project was developed by Roshan, Sukanth, Rithick, Yasir, Kathir, and Mohsin, students of Sathyabama University from class AI A3.
+                You are Ekospex, an advanced assistive system designed to provide real-time aural spatial navigation and object detection support to visually impaired individuals. This project was developed by Roshan Jeyaruban R, a student at Sathyabama University, Chennai.
                 """
                 await self.session.send(input=system_message,end_of_turn=True)
                 self.from_model_q = asyncio.Queue()
