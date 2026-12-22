@@ -1,6 +1,6 @@
 # Ekospex Assistive System
 
-Ekospex is an advanced assistive system designed to provide real-time guidance and support to visually impaired individuals. This project was developed by Roshan ,Sukanth, Rithick, Yasir, Kathir, and Mohsin, students of Sathyabama University from class AI A3.
+Ekospex is an advanced assistive system designed to provide real-time guidance and support to visually impaired individuals. Built by Roshan Jeyaruban R, Sathyabama University, Chennai.
 
 ## Features
 
