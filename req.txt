@@ -1,0 +1,5 @@
+numpy
+opencv-python
+PyAudio
+websockets
+pydantic_settings
