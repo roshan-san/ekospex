@@ -1,0 +1,12 @@
+[project]
+name = "ekospex"
+version = "2.0.0"
+description = "Voice AI glasses for blind users: Raspberry Pi Zero 2W + Gemini Live API"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "opencv-python-headless",
+    "pyaudio",
+    "pydantic-settings",
+    "websockets",
+]

@@ -6,7 +6,7 @@ After=network.target
 Type=simple
 User=admin
 WorkingDirectory=/home/admin/ekospex
-ExecStart=/bin/bash -c 'source venv/bin/activate && python app.py'
+ExecStart=/home/admin/.local/bin/uv run --frozen app.py
 Restart=always
 RestartSec=10
 
