@@ -163,7 +163,7 @@ async def connect_and_configure():
                 frames_per_buffer=CHUNK_FRAMES,
             )
 
-            cap = cv2.VideoCapture(1, cv2.CAP_DSHOW)
+            cap = cv2.VideoCapture(0)
             video_enabled = bool(cap.isOpened())
             if not video_enabled:
                 print("Camera not available; continuing without video.")
